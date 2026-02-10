@@ -2,10 +2,10 @@
   <div class="page-container">
     <h2>Sobre o Projeto</h2>
     <div class="about-content">
-      <p><strong>Disciplina:</strong> Programação Web</p>
-      <p><strong>Objetivo:</strong> Criar um Checklist de Hábitos usando Vue.js.</p>
+      <p><strong>Disciplina:</strong> Design Web</p>
+      <p><strong>Objetivo:</strong> Criar um Checklist de Hábitos.</p>
       <hr>
-      <p>Desenvolvido com ❤️ usando Vue 3 e Vue Router.</p>
+      <p>Desenvolvido por Andriw Davi e João Augusto.</p>
     </div>
   </div>
 </template>

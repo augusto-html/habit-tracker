@@ -2,7 +2,7 @@
   <div class="page home">
     <h1>Bem-vindo ao HabitTracker</h1>
     <p>Organize sua rotina, alcance suas metas.</p>
-    <img src="@/assets/img/teste.webp" alt="Início" class="img-responsive"></img>
+    <img src="@/assets/img/home.webp" alt="Início" class="img-responsive"></img>
     <div class="actions">
       <router-link to="/dashboard" class="btn-start">Começar Agora</router-link>
     </div>
