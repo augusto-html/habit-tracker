@@ -1,15 +1,15 @@
 <template>
   <footer class="footer">
-    <p>&copy; 2026 HabitTrack - Trabalho Acadêmico</p>
+    <p>&copy; 2026 HabitTracker - Projeto Acadêmico</p>
   </footer>
 </template>
 
 <style scoped>
 .footer {
+  background-color: #2c3e50;
+  color: #ecf0f1;
   text-align: center;
   padding: 20px;
-  background: #2c3e50;
-  color: #ecf0f1;
-  margin-top: auto; /* Empurra para o final da página */
+  margin-top: auto;
 }
 </style>

@@ -1,17 +1,16 @@
 <template>
-  <div class="page">
+  <div class="page-container">
     <h2>Sobre o Projeto</h2>
-    <div class="content">
-      <p>Este sistema foi desenvolvido para a disciplina de <strong>Programação Web</strong>.</p>
-      <p>O objetivo é ajudar usuários a controlarem seus hábitos diários.</p>
+    <div class="about-content">
+      <p><strong>Disciplina:</strong> Programação Web</p>
+      <p><strong>Objetivo:</strong> Criar um Checklist de Hábitos usando Vue.js.</p>
       <hr>
-      <p><strong>Tecnologias:</strong> Vue.js 3, Vue Router.</p>
-      <p><strong>Aluno(a):</strong> Seu Nome Aqui</p>
+      <p>Desenvolvido com ❤️ usando Vue 3 e Vue Router.</p>
     </div>
   </div>
 </template>
 
 <style scoped>
-.page { padding: 20px; max-width: 600px; margin: 0 auto; }
-.content { background: #f9f9f9; padding: 20px; border-radius: 10px; }
+.page-container { max-width: 600px; margin: 0 auto; text-align: center; }
+.about-content { background: white; padding: 30px; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
 </style>

@@ -1,24 +1,28 @@
 <template>
-  <div class="page">
-    <h2>Estatísticas</h2>
-    <div class="card-stats">
-      <h3>Seu Progresso Hoje</h3>
-      <div class="progress-bar">
-        <div class="fill" style="width: 70%">70%</div>
+  <div class="page-container">
+    <h2>Seu Progresso</h2>
+    <div class="stats-box">
+      <div class="stat">
+        <h3>5</h3>
+        <p>Dias seguidos</p>
       </div>
-      <ul>
-        <li>Dias consecutivos: <strong>5</strong></li>
-        <li>Hábitos completados: <strong>12</strong></li>
-      </ul>
+      <div class="stat">
+        <h3>12</h3>
+        <p>Hábitos Feitos</p>
+      </div>
+    </div>
+    <div class="chart-mockup">
+      <p>Progresso da Semana</p>
+      <div class="bar" style="width: 80%">80%</div>
     </div>
   </div>
 </template>
 
 <style scoped>
-.page { padding: 20px; text-align: center; }
-.card-stats { background: #f8f9fa; padding: 30px; border-radius: 10px; display: inline-block; width: 100%; max-width: 500px; }
-.progress-bar { background: #e0e0e0; height: 25px; border-radius: 15px; margin: 20px 0; overflow: hidden; }
-.fill { background: #42b983; height: 100%; text-align: center; color: white; line-height: 25px; }
-ul { list-style: none; padding: 0; text-align: left; margin-top: 20px; }
-li { margin-bottom: 10px; border-bottom: 1px solid #eee; padding-bottom: 5px; }
+.page-container { max-width: 600px; margin: 0 auto; text-align: center; }
+.stats-box { display: flex; justify-content: center; gap: 20px; margin-bottom: 30px; }
+.stat { background: white; padding: 20px; border-radius: 10px; width: 100px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+.stat h3 { color: #42b983; margin: 0; font-size: 2rem; }
+.chart-mockup { background: white; padding: 20px; border-radius: 10px; }
+.bar { background: #42b983; height: 30px; color: white; line-height: 30px; border-radius: 5px; }
 </style>

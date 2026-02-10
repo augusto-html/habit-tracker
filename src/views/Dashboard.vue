@@ -1,24 +1,23 @@
 <template>
-  <div class="page">
-    <h2>Meus Hábitos</h2>
+  <div class="page-container">
+    <h2>Meus Hábitos Diários</h2>
     
-    <div class="add-box">
-      <input v-model="novoHabito" @keyup.enter="adicionar" placeholder="Novo hábito (ex: Beber água)" />
+    <div class="input-group">
+      <input v-model="novoHabito" @keyup.enter="adicionar" placeholder="Digite um novo hábito...">
       <button @click="adicionar">Adicionar</button>
     </div>
 
-    <div class="list">
+    <div class="lista">
       <HabitItem 
         v-for="(h, index) in habitos" 
         :key="index"
         :titulo="h.texto"
-        :feito="h.feito"
+        :concluido="h.feito"
         @toggle="h.feito = !h.feito"
         @remover="habitos.splice(index, 1)"
       />
+      <p v-if="habitos.length === 0">Nenhum hábito na lista. Adicione um!</p>
     </div>
-    
-    <p v-if="habitos.length === 0">Nenhum hábito cadastrado ainda.</p>
   </div>
 </template>
 
@@ -31,8 +30,8 @@ export default {
     return {
       novoHabito: '',
       habitos: [
-        { texto: 'Ler 10 páginas', feito: false },
-        { texto: 'Academia', feito: true }
+        { texto: 'Beber 2L de água', feito: false },
+        { texto: 'Ler 10 páginas', feito: true }
       ]
     }
   },
@@ -48,8 +47,8 @@ export default {
 </script>
 
 <style scoped>
-.page { max-width: 600px; margin: 0 auto; padding: 20px; }
-.add-box { display: flex; gap: 10px; margin-bottom: 20px; }
-.add-box input { flex: 1; padding: 10px; border: 1px solid #ddd; border-radius: 5px; }
-.add-box button { background: #2c3e50; color: white; border: none; padding: 0 20px; border-radius: 5px; cursor: pointer; }
+.page-container { max-width: 600px; margin: 0 auto; }
+.input-group { display: flex; gap: 10px; margin-bottom: 20px; }
+.input-group input { flex: 1; padding: 10px; border-radius: 5px; border: 1px solid #ddd; }
+.input-group button { background: #2c3e50; color: white; border: none; padding: 0 20px; border-radius: 5px; cursor: pointer; }
 </style>

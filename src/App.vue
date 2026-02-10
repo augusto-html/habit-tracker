@@ -1,7 +1,7 @@
 <template>
   <div class="app-container">
     <Navbar />
-    <div class="main-content">
+    <div class="content">
       <router-view />
     </div>
     <Footer />
@@ -18,8 +18,7 @@ export default {
 </script>
 
 <style>
-/* Estilos Globais */
-body { margin: 0; font-family: Avenir, Helvetica, Arial, sans-serif; color: #2c3e50; }
+body { margin: 0; font-family: 'Avenir', sans-serif; background-color: #f4f7f6; color: #333; }
 .app-container { display: flex; flex-direction: column; min-height: 100vh; }
-.main-content { flex: 1; }
+.content { flex: 1; padding: 20px; }
 </style>

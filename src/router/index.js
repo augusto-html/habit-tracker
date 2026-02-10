@@ -6,11 +6,11 @@ import Dicas from '../views/Dicas.vue'
 import Sobre from '../views/Sobre.vue'
 
 const routes = [
-  { path: '/', component: Home },
-  { path: '/dashboard', component: Dashboard },
-  { path: '/estatisticas', component: Estatisticas },
-  { path: '/dicas', component: Dicas },
-  { path: '/sobre', component: Sobre }
+  { path: '/', name: 'Home', component: Home },
+  { path: '/dashboard', name: 'Dashboard', component: Dashboard },
+  { path: '/estatisticas', name: 'Estatisticas', component: Estatisticas },
+  { path: '/dicas', name: 'Dicas', component: Dicas },
+  { path: '/sobre', name: 'Sobre', component: Sobre }
 ]
 
 const router = createRouter({

@@ -1,17 +1,19 @@
 <template>
   <div class="page home">
-    <h1>Transforme sua rotina</h1>
-    <p>O melhor lugar para gerenciar seus hábitos diários.</p>
-    <img src="@/assets/img/hero.png" alt="Capa" class="hero-img" />
-    <router-link to="/dashboard" class="btn-cta">Começar Agora</router-link>
+    <h1>Bem-vindo ao HabitTracker</h1>
+    <p>Organize sua rotina, alcance suas metas.</p>
+    <img src="@/assets/img/teste.webp" alt="Início" class="img-responsive"></img>
+    <div class="actions">
+      <router-link to="/dashboard" class="btn-start">Começar Agora</router-link>
+    </div>
   </div>
 </template>
 
 <style scoped>
 .home { text-align: center; padding: 40px; }
-.hero-img { max-width: 400px; margin: 30px 0; border-radius: 10px; }
-.btn-cta {
-  background: #42b983; color: white; padding: 12px 24px;
-  text-decoration: none; border-radius: 5px; font-weight: bold;
+.img-responsive { max-width: 100%; height: auto; margin: 30px 0; border-radius: 10px; }
+.btn-start {
+  background: #42b983; color: white; padding: 15px 30px;
+  text-decoration: none; border-radius: 5px; font-size: 1.2rem;
 }
 </style>

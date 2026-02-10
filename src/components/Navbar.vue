@@ -1,7 +1,7 @@
 <template>
   <nav class="navbar">
-    <div class="logo">✅ HabitTrack</div>
-    <div class="menu">
+    <div class="logo">✅ HabitTracker</div>
+    <div class="links">
       <router-link to="/">Início</router-link>
       <router-link to="/dashboard">Painel</router-link>
       <router-link to="/estatisticas">Progresso</router-link>
@@ -13,8 +13,8 @@
 
 <style scoped>
 .navbar {
-  background: #42b983;
-  padding: 1rem 2rem;
+  background-color: #42b983;
+  padding: 15px 30px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -22,11 +22,11 @@
   box-shadow: 0 2px 5px rgba(0,0,0,0.1);
 }
 .logo { font-size: 1.5rem; font-weight: bold; }
-.menu a {
+.links a {
   color: white;
   text-decoration: none;
   margin-left: 20px;
   font-weight: 500;
 }
-.menu a:hover { text-decoration: underline; }
+.links a:hover { text-decoration: underline; }
 </style>
